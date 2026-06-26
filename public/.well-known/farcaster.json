@@ -1,0 +1,21 @@
+{
+  "frame": {
+    "version": "1",
+    "name": "StreamClap Music Review",
+    "iconUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_ddf097dd-5514-4120-b34a-bc24e38f8cb2-V4jt0wQL3GsVMauD5XZqTRMbIuSVG8",
+    "homeUrl": "https://map-moon-621.preview.series.engineering",
+    "imageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_ddf097dd-5514-4120-b34a-bc24e38f8cb2-V4jt0wQL3GsVMauD5XZqTRMbIuSVG8",
+    "buttonTitle": "Open with Ohara",
+    "splashImageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/farcaster/splash_images/splash_image1.svg",
+    "splashBackgroundColor": "#ffffff",
+    "tags": [
+      "ohara",
+      "mini-app",
+      "base",
+      "farcaster"
+    ],
+    "primaryCategory": "entertainment",
+    "ogTitle": "StreamClap Music Review",
+    "ogImageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_ddf097dd-5514-4120-b34a-bc24e38f8cb2-V4jt0wQL3GsVMauD5XZqTRMbIuSVG8"
+  }
+}
